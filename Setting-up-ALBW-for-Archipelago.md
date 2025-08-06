@@ -141,6 +141,12 @@ Azahar does not allow you to use `.3ds` files to play games, only `.cci` files, 
 
 If you have done all these steps correctly, you should be able to simply start the game in Azahar, and connect to your Archipelago room port (`archipelago.gg:#####`). If working correctly, the Archipelago Client should say `Connected` and all the `Room Information` below. If you do not see `Emulator connected`, refer to the troubleshooting section below.
 
+### HD Texture pack (optional)
+
+There is an HD Texture pack made by Henriko Magnifico which can be found [here](https://www.henrikomagnifico.com/zelda-a-link-between-worlds-4k). You have to sign up to his [Patreon](https://www.patreon.com/henrikomagnifico) to get access to it, but it's completely free. Custom textures are fully supported by Azahar and works perfectly together with ALBW Randomized. [This page](https://github.com/TexturesGuide/ALBW_4K_Setup/wiki/Setup-Guide-&-F.A.Q) has all the information about how to install it.
+
+Adding this is very much optional, but I figured I'd mention it for any interested parties. The pack itself has very little cost to performance, and I use and recommend it myself.
+
 ## Test your setup
 
 A final test you can do to see if everything is working properly is to start your game in Azahar, going to file select, and see if the code of the seed is displayed in a bunch of symbols at the top. If it is, it means you properly genned, patched, and set up Azahar.
