@@ -18,7 +18,7 @@ For Linux, I recommend getting the `.tar.gz` version of Archipelago; this guide 
 
 ## Other languages
 
-French: guigui0246 made [a guide](https://github.com/guigui0246/albw-archipelago-french-doc/blob/main/docs/setup_fr.md) for the setup process in French.
+[French](https://github.com/guigui0246/albw-archipelago-french-doc/blob/main/docs/setup_fr.md) by guigui0246.
 
 ## What you need
 
