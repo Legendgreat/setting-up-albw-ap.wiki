@@ -18,6 +18,8 @@ For Linux, I recommend getting the `.tar.gz` version of Archipelago; this guide 
 
 ## Other languages
 
+There are setup guides in various other language, for people who prefer guides in their native language.
+
 [French](https://github.com/guigui0246/albw-archipelago-french-doc/blob/main/docs/setup_fr.md) by guigui0246.
 
 ## What you need
