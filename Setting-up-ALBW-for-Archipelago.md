@@ -16,6 +16,10 @@ This guide should work flawlessly for any machine running Windows 10+.
 
 For Linux, I recommend getting the `.tar.gz` version of Archipelago; this guide should work for that version. The `AppImage` version is more complex and I might make a guide for that in the future, but currently this guide will not work.
 
+## Other languages
+
+French: guigui0246 made [a guide](https://github.com/guigui0246/albw-archipelago-french-doc/blob/main/docs/setup_fr.md) for the setup process in French.
+
 ## What you need
 
 - [ ] The latest version of [Azahar](https://azahar-emu.org/) ([GitHub releases](https://github.com/azahar-emu/azahar/releases)) or Citra/Lime3DS.
