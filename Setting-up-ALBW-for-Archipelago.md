@@ -1,5 +1,7 @@
 ## Preface
 
+** Updating Archipelago past 0.6.x+ clears the `lib` folder. Make sure your `lib` folder still contains `albwrandomizer` before troubleshooting. **
+
 If you came here to troubleshoot while joining or hosting a sync/async, I recommend switching to another game for now and troubleshooting later.
 
 The setup is a little finnicky and the reason it doesn't work on your machine can have lots of different reasons.
